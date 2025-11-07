@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mlb-salary-floor-calculator/static/css/main.da4e0bc8.css",
+    "main.js": "/mlb-salary-floor-calculator/static/js/main.10f1e369.js",
+    "index.html": "/mlb-salary-floor-calculator/index.html",
+    "main.da4e0bc8.css.map": "/mlb-salary-floor-calculator/static/css/main.da4e0bc8.css.map",
+    "main.10f1e369.js.map": "/mlb-salary-floor-calculator/static/js/main.10f1e369.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.da4e0bc8.css",
+    "static/js/main.10f1e369.js"
+  ]
+}
